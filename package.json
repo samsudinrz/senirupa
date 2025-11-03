@@ -19,7 +19,7 @@
     "astro": "^4.9.2",
     "astro-compressor": "^0.4.1",
     "globby": "^14.0.1",
-    "gsap": "^3.12.5",
+    "gsap": "^3.13.0",
     "html-minifier-terser": "^7.2.0",
     "preline": "^2.3.0",
     "sharp": "^0.33.4",
